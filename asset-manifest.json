@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FrancoLab1/static/css/main.e6c13ad2.css",
+    "main.js": "/FrancoLab1/static/js/main.9137f197.js",
+    "static/js/453.39b091d2.chunk.js": "/FrancoLab1/static/js/453.39b091d2.chunk.js",
+    "index.html": "/FrancoLab1/index.html",
+    "main.e6c13ad2.css.map": "/FrancoLab1/static/css/main.e6c13ad2.css.map",
+    "main.9137f197.js.map": "/FrancoLab1/static/js/main.9137f197.js.map",
+    "453.39b091d2.chunk.js.map": "/FrancoLab1/static/js/453.39b091d2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9137f197.js"
+  ]
+}
